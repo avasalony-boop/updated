@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EliseAI Legal Watchtower</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': '#F5F3FF',        // Main background (Violet-50)
+              'brand-secondary': '#FFFFFF',      // Card background (White)
+              'card-border': '#DDD6FE',          // Light lilac border (Violet-200)
+              'brand-text': '#111827',           // Primary text (Gray-900)
+              'text-muted-meta': '#4B5563',      // Muted text for meta info (Gray-600)
+              'text-muted-helper': '#6B7280',    // Helper text (Gray-500)
+              'brand-accent': '#7C3AED',         // Main Purple (Violet-600)
+              'brand-accent-hover': '#6D28D9',   // Darker purple for hover (Violet-700)
+              'brand-accent-light': '#A78BFA',   // Darker Lilac (Violet-400)
+              'focus-ring': '#8B5CF6',           // Stronger purple for focus (Violet-500)
+            },
+            boxShadow: {
+              'inner': 'inset 0 2px 4px 0 rgb(0 0 0 / 0.05)',
+            },
+            keyframes: {
+              'fade-in': {
+                  '0%': { opacity: '0', transform: 'translateY(10px)' },
+                  '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+            },
+            animation: {
+                'fade-in': 'fade-in 0.5s ease-out forwards',
+            },
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.19.0",
+    "d3": "https://aistudiocdn.com/d3@^7.9.0",
+    "topojson-client": "https://aistudiocdn.com/topojson-client@^3.1.0",
+    "geojson": "https://aistudiocdn.com/geojson@^0.5.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-brand-primary text-brand-text">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
